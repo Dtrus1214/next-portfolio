@@ -52,7 +52,7 @@ const Navbar = () => {
 						/>
 					</Link>
 					<p className="text-white text-[18px] font-bold cursor-pointer flex">
-						Om &nbsp; <span className="sm:block hidden ">| devstar12</span>
+						Om &nbsp; <span className="sm:block hidden ">| Dtrus1214</span>
 					</p> */}
 				</div>
 

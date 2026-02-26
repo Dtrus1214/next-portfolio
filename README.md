@@ -30,7 +30,7 @@ Before you start, make sure you have the following software installed on your co
 1. Clone the repository to your local machine
 
 ```bash
-  git clone https://github.com/devstar12/next-portfolio.git
+  git clone https://github.com/Dtrus1214/next-portfolio.git
 
 ```
 
@@ -71,7 +71,7 @@ Specializations:
 
 ## 🙋‍♂️ Connect With Me
 
-[<img src="https://skillicons.dev/icons?i=github" />](https://github.com/devstar12)&nbsp;
+[<img src="https://skillicons.dev/icons?i=github" />](https://github.com/Dtrus1214)&nbsp;
 [<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/om-patel-401068143/)&nbsp;
 [<img src="https://skillicons.dev/icons?i=instagram" />](https://www.instagram.com/_21omp/)&nbsp;
 [<img src="https://skillicons.dev/icons?i=devto" />](https://portfoliobyom.netlify.app/)
@@ -82,12 +82,12 @@ Specializations:
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <a href="https://github.com/devstar12">
+    <a href="https://github.com/Dtrus1214">
       <img src="https://skillicons.dev/icons?i=github" />
     </a>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://github.com/devstar12/Project_3DPortfolio/assets/78680563/2fcf609b-e802-4fec-8c82-8f55fd043437" alt="Om's Logo Image"/>
+  <img src="https://github.com/Dtrus1214/Project_3DPortfolio/assets/78680563/2fcf609b-e802-4fec-8c82-8f55fd043437" alt="Om's Logo Image"/>
 </p>
