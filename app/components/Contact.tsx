@@ -35,7 +35,7 @@ const Contact = () => {
 					from_name: form.name,
 					to_name: "Daniel",
 					from_email: form.email,
-					to_email: "flywing.tech.1214@gmail.com",
+					to_email: "daniel.dev.1229@gmail.com",
 					message: form.message,
 				},
 				"VeFeVdEHL9F9_i6xp",

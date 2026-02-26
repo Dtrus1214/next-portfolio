@@ -17,7 +17,7 @@ const Footer = () => {
         </p>
 
         <Link
-          href={`mailto:flywing.tech.1214@gmail.com`}
+          href={`mailto:daniel.dev.1229@gmail.com`}
           target="_blank"
           rel="noreferrer noopener"
           className="md:mt-10"
